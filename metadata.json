@@ -1,0 +1,6 @@
+{
+  "name": "Masjid Al Hidayah",
+  "description": "Sistem Informasi Manajemen, Presensi, Jurnal Pembelajaran, Monitoring, dan Statistik Kehadiran Masjid Al Hidayah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

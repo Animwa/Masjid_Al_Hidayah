@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Google Apps Script & documentation excluded from GitHub
+*.gs
+Code.gs
+gas/
+backend-gas/
+README.md
+readme.md
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.*

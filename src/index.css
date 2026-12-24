@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+
+  /* Calm glare-free sage light palette (no harsh pure white) */
+  --color-canvas: #d9e6df;
+  --color-surface: #e9f0ec;
+  --color-surface-subtle: #d4e3db;
+  --color-surface-muted: #e0eae4;
+  --color-surface-disabled: #d5dfd9;
+  --color-footer: #d2e0d8;
+  --color-track: #cfdfd6;
+  --color-thead: #c7dcd1;
+  --color-thead-border: #a6c6b6;
+  --color-row-hover: #ddeae3;
+  --color-line: #b5cfc1;
+  --color-line-strong: #94b6a4;
+
+  --color-ink: #0d281f;
+  --color-ink-secondary: #274439;
+  --color-ink-muted: #446357;
+  --color-heading: #093627;
+
+  /* Rich Masjid palette */
+  --color-sidebar: #0a3b2c;
+  --color-sidebar-soft: #12523f;
+  --color-forest: #0a3b2c;
+  --color-forest-soft: #12523f;
+  --color-accent: #0c6b4d;
+  --color-accent-hover: #09523b;
+  --color-accent-text: #095c41;
+  --color-teal: #0b647d;
+  --color-teal-soft: #cbe3eb;
+  --color-brass: #96640c;
+  --color-gold: #e8b846;
+  --color-gold-hover: #d8a532;
+  --color-gold-soft: #eadcb9;
+
+  /* Rotating tinted card header bands (Soft Light) */
+  --band-emerald-bg: #cde3d7;
+  --band-emerald-border: #abceb9;
+  --band-emerald-title: #084e38;
+  --band-emerald-meta: #0d6247;
+
+  --band-teal-bg: #cbe3eb;
+  --band-teal-border: #a6cedb;
+  --band-teal-title: #0b5368;
+  --band-teal-meta: #0d6982;
+
+  --band-sky-bg: #cde1f0;
+  --band-sky-border: #a7cbe5;
+  --band-sky-title: #074d73;
+  --band-sky-meta: #096294;
+
+  --band-amber-bg: #eadcb9;
+  --band-amber-border: #d6c18f;
+  --band-amber-title: #6e4606;
+  --band-amber-meta: #87580a;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Midnight Emerald dark palette */
+  --color-canvas: #081b15;
+  --color-surface: #0f2920;
+  --color-surface-subtle: #16362b;
+  --color-surface-muted: #0b221a;
+  --color-surface-disabled: #0c2019;
+  --color-footer: #0b2019;
+  --color-track: #143227;
+  --color-thead: #15392c;
+  --color-thead-border: #255543;
+  --color-row-hover: #143328;
+  --color-line: #1f4739;
+  --color-line-strong: #2e604e;
+
+  --color-ink: #e7f4ee;
+  --color-ink-secondary: #b7d4c7;
+  --color-ink-muted: #84aa9b;
+  --color-heading: #ebf7f1;
+
+  /* Rich Masjid dark accents */
+  --color-sidebar: #05130f;
+  --color-sidebar-soft: #103227;
+  --color-forest: #061812;
+  --color-forest-soft: #113428;
+  --color-accent: #109168;
+  --color-accent-hover: #0d7a58;
+  --color-accent-text: #6ee7b7;
+  --color-teal: #22d3ee;
+  --color-teal-soft: #10323e;
+  --color-brass: #fbbf24;
+  --color-gold: #f2c14e;
+  --color-gold-hover: #f7cf6c;
+  --color-gold-soft: #332711;
+
+  /* Rotating tinted card header bands (Dark) */
+  --band-emerald-bg: #13382a;
+  --band-emerald-border: #215440;
+  --band-emerald-title: #6ee7b7;
+  --band-emerald-meta: #34d399;
+
+  --band-teal-bg: #10323e;
+  --band-teal-border: #1e4e5e;
+  --band-teal-title: #67e8f9;
+  --band-teal-meta: #22d3ee;
+
+  --band-sky-bg: #102f46;
+  --band-sky-border: #1c4a6b;
+  --band-sky-title: #7dd3fc;
+  --band-sky-meta: #38bdf8;
+
+  --band-amber-bg: #362912;
+  --band-amber-border: #56411c;
+  --band-amber-title: #fcd34d;
+  --band-amber-meta: #fbbf24;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    touch-action: manipulation;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural deep emerald grid for entry screen */
+.entry-grid {
+  background-color: var(--color-sidebar);
+  background-image:
+    linear-gradient(to right, rgba(242, 193, 78, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 193, 78, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Scoped light-paper palette for printable sheet modal (crisp in light, dark & print) */
+.paper-sheet {
+  color-scheme: light;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #edf4f0;
+  --color-surface-muted: #f5f9f6;
+  --color-line: #c9dcd1;
+  --color-line-strong: #9fbcae;
+  --color-ink: #0d281f;
+  --color-ink-secondary: #274439;
+  --color-ink-muted: #4a6b5e;
+  --color-heading: #093627;
+  --color-forest: #0a3b2c;
+  --color-accent: #0c6b4d;
+  --color-accent-hover: #09523b;
+  background-color: #ffffff;
+  color: #0d281f;
+}
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 8mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0d2b21 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-root {
+    position: static !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    max-width: none !important;
+    max-height: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    color: #0d2b21 !important;
+  }
+}

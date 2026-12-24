@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Masjid Al Hidayah">
+  <rect width="64" height="64" rx="14" fill="#0c6b4d" />
+  <rect x="7" y="7" width="50" height="50" rx="9" fill="none" stroke="#f2c14e" stroke-opacity="0.55" stroke-width="1.5" />
+  <path d="M32 13a3.6 3.6 0 1 0 2.8 5.9 2.9 2.9 0 1 1-2.8-5.9z" fill="#f2c14e" />
+  <rect x="31.2" y="18.5" width="1.6" height="5" fill="#f2c14e" />
+  <path d="M18 35c0-8 6.2-13.5 14-13.5S46 27 46 35v14H36v-7a4 4 0 0 0-8 0v7H18V35z" fill="#ffffff" />
+  <rect x="12.5" y="29" width="4.2" height="20" rx="1" fill="#ffffff" />
+  <circle cx="14.6" cy="29" r="2.1" fill="#f2c14e" />
+  <rect x="47.3" y="29" width="4.2" height="20" rx="1" fill="#ffffff" />
+  <circle cx="49.4" cy="29" r="2.1" fill="#f2c14e" />
+</svg>
